@@ -1,0 +1,74 @@
+
+
+
+
+
+
+## Objectifs
+
+Les objectifs de ce portfolio sont :
+
+- Présenter mes projets techniques
+- Démontrer mes compétences en programmation
+- Utiliser GitHub comme outil professionnel
+- Montrer ma capacité à travailler en équipe
+
+---
+
+## Projet principal
+
+### Projet : Application de gestion de stock
+
+Dans ce projet, j’ai développé une application backend avec Node.js.
+
+Fonctionnalités :
+
+- Gestion des produits
+- Gestion des catégories
+- Gestion des fournisseurs
+- Gestion des utilisateurs
+- Historique des stocks
+- Sécurité avec middleware auth.js
+
+Fichiers importants :
+
+- controllers/ProduitController.js
+- controllers/CategorieController.js
+- controllers/FournisseurController.js
+- controllers/UtilisateurController.js
+- middleware/auth.js
+
+---
+
+## Technologies utilisées
+
+- JavaScript
+- Node.js
+- Express.js
+- GitHub
+- API REST
+
+---
+
+## Travail collaboratif
+
+Ce projet a été réalisé en utilisant :
+
+- commits GitHub
+- issues
+- pull requests
+- gestion des versions
+
+---
+
+## Auteur
+
+Nom : Kosseila Boucellam  
+Programme : Intelligence Artificielle  
+Collège : La Cité  
+
+---
+
+## Lien GitHub
+
+Ce dépôt fait partie de mon portfolio professionnel GitHub.
